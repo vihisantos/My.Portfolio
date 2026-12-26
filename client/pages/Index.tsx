@@ -21,7 +21,6 @@ import { ArrowRight, Code2, Database, GitBranch, Zap } from "lucide-react";
 import ecommerceImg from "@/assets/projects/ecommerce.png";
 import taskManagementImg from "@/assets/projects/task-management.png";
 import { useState, useMemo, useEffect } from "react";
-import { motion } from "framer-motion";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { SpotifyWidget } from "@/components/SpotifyWidget";
 import { SocialHub } from "@/components/SocialHub";
