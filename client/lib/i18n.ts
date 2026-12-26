@@ -14,7 +14,7 @@ export const translations = {
       title: 'Construindo experiências web',
       titleGradient: 'modernas',
       description:
-        'Sou um desenvolvedor full-stack apaixonado por criar aplicações escaláveis e modernas. Atualmente cursando Análise e Desenvolvimento de Sistemas e Gestão de T.I.',
+        'Sou um desenvolvedor full-stack apaixonado por criar aplicações escaláveis e modernas. Sou formado em Análise e Desenvolvimento de Sistemas, curso Gestão de Tecnologia da Informação e uma pós-graduação em Ciência de Dados e Inteligência Artificial.',
       viewWork: 'Ver Meu Trabalho',
       getInTouch: 'Entrar em Contato',
       stats: {
@@ -28,7 +28,7 @@ export const translations = {
       title: 'Transformando ideias em',
       titleGradient: 'soluções digitais',
       description:
-        'Sou um desenvolvedor full-stack e UX/UI Designer dedicado com paixão por criar aplicações escaláveis e de alto desempenho. Atualmente cursando Análise e Desenvolvimento de Sistemas e Gestão de T.I, combino conhecimento teórico com experiência prática.',
+        'Sou um desenvolvedor full-stack e UX/UI Designer dedicado com paixão por criar aplicações escaláveis e de alto desempenho. Sou formado em Análise e Desenvolvimento de Sistemas e atualmente curso Gestão de Tecnologia da Informação e pós-graduação em Ciência de Dados e Inteligência Artificial, combinando formação técnica, gestão e aprofundamento em tecnologias emergentes.',
       skillsTitle: 'Minhas competências',
       educationTitle: 'Educação & Aprendizado',
       frontend: 'Frontend',

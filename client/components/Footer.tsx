@@ -36,7 +36,7 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#capybara" className="text-slate-400 hover:text-primary transition-colors flex items-center gap-2 group">
+                <a href="https://capybaraholding.com.br" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-primary transition-colors flex items-center gap-2 group">
                   <span className="w-1.5 h-1.5 rounded-full bg-primary/50 group-hover:w-3 transition-all"></span>
                   {t('nav.capybara')}
                 </a>
@@ -119,7 +119,7 @@ export function Footer() {
             <div className="flex items-center gap-1 opacity-80 hover:opacity-100 transition-opacity">
               <span className="text-[10px] uppercase tracking-tighter text-slate-500 font-bold">Developed by</span>
               <a 
-                href="https://github.com/vihisantos" 
+                href="https://capybaraholding.com.br" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="glitch-text font-black text-primary tracking-tight"
