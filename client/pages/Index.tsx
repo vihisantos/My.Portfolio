@@ -429,161 +429,30 @@ export default function Index() {
         <SectionDivider position="bottom" fill="text-white dark:text-slate-950" type="curve" height="h-24" className="scale-y-[-1]" />
       </section>
 
-      {/* Capybara Holding Section */}
-      <section id="capybara" className="section-padding">
+      {/* Empreendedorismo: a Holding é apresentada no site institucional. */}
+      <section id="capybara" className="section-padding bg-slate-50 dark:bg-slate-900">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="relative hidden lg:block">
-              <div className="absolute inset-0 bg-gradient-to-r from-secondary/20 to-primary/20 rounded-3xl blur-3xl"></div>
-              <div className="relative bg-gradient-to-br from-secondary/10 to-primary/10 rounded-3xl p-12 border border-secondary/30 dark:border-secondary/20 flex items-center justify-center min-h-96">
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5 }}
-                  className="w-full max-w-md bg-white/5 dark:bg-slate-900/50 backdrop-blur-md rounded-2xl border border-primary/20 p-6 shadow-2xl relative overflow-hidden group"
-                >
-                  {/* Decorative Elements */}
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 blur-3xl -z-10 group-hover:bg-primary/20 transition-colors duration-500"></div>
-                  <div className="absolute bottom-0 left-0 w-32 h-32 bg-secondary/10 blur-3xl -z-10 group-hover:bg-secondary/20 transition-colors duration-500"></div>
-
-                  {/* Header Mockup */}
-                  <div className="flex items-center justify-between mb-6 border-b border-border/50 pb-4">
-                    <div className="flex gap-1.5">
-                      <div className="w-3 h-3 rounded-full bg-red-400/50 hover:bg-red-400 transition-colors cursor-pointer"></div>
-                      <div className="w-3 h-3 rounded-full bg-amber-400/50 hover:bg-amber-400 transition-colors cursor-pointer"></div>
-                      <div className="w-3 h-3 rounded-full bg-emerald-400/50 hover:bg-emerald-400 transition-colors cursor-pointer"></div>
-                    </div>
-                    <div className="text-[10px] font-mono text-muted-foreground uppercase tracking-widest bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded flex items-center gap-2">
-                      <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-                      HOLDING COMMAND CENTER
-                    </div>
-                  </div>
-
-                  {/* Live Terminal Log */}
-                  <div className="mb-6 h-12 bg-black/5 dark:bg-black/20 rounded-lg p-3 border border-border/50 font-mono text-[10px] sm:text-xs text-muted-foreground flex items-center overflow-hidden">
-                    <span className="text-secondary mr-2">{">"}</span>
-                    <motion.div
-                      initial={{ width: 0 }}
-                      animate={{ width: "100%" }}
-                      transition={{ duration: 3, ease: "linear", repeat: Infinity, repeatType: "reverse", repeatDelay: 1 }}
-                      className="overflow-hidden whitespace-nowrap"
-                    >
-                      [LIVE] Analyzing ecosystem metrics...
-                    </motion.div>
-                  </div>
-
-                  {/* Metrics Grid */}
-                  <div className="grid grid-cols-2 gap-4 mb-6">
-                    <motion.div
-                      whileHover={{ scale: 1.05 }}
-                      className="bg-white dark:bg-slate-800/80 p-3 rounded-xl border border-border/50 group-hover:border-primary/30 transition-all cursor-default"
-                    >
-                      <p className="text-[10px] text-muted-foreground uppercase">{t('capybara.activeProjects') || 'Projetos Ativos'}</p>
-                      <div className="flex items-baseline gap-1">
-                        <motion.p
-                          initial={{ opacity: 0, scale: 0.5 }}
-                          whileInView={{ opacity: 1, scale: 1 }}
-                          transition={{ type: "spring", stiffness: 100, delay: 0.2 }}
-                          className="text-2xl font-bold gradient-text"
-                        >
-                          08
-                        </motion.p>
-                      </div>
-                    </motion.div>
-                    <motion.div
-                      whileHover={{ scale: 1.05 }}
-                      className="bg-white dark:bg-slate-800/80 p-3 rounded-xl border border-border/50 group-hover:border-secondary/30 transition-all cursor-default"
-                    >
-                      <p className="text-[10px] text-muted-foreground uppercase">{t('capybara.incubating') || 'Em Incubação'}</p>
-                      <motion.p
-                        initial={{ opacity: 0, scale: 0.5 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        transition={{ type: "spring", stiffness: 100, delay: 0.4 }}
-                        className="text-2xl font-bold text-slate-400"
-                      >
-                        02
-                      </motion.p>
-                    </motion.div>
-                  </div>
-
-                  {/* Status Bar */}
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="text-muted-foreground">Ecosystem Health</span>
-                      <motion.span
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        transition={{ repeat: Infinity, duration: 2, repeatType: "reverse" }}
-                        className="text-emerald-500 font-medium"
-                      >
-                        99.9%
-                      </motion.span>
-                    </div>
-                    <div className="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                      <motion.div
-                        initial={{ width: "0%" }}
-                        whileInView={{ width: "99.9%" }}
-                        transition={{ duration: 1.5, ease: "easeOut" }}
-                        className="h-full bg-gradient-to-r from-primary to-secondary relative"
-                      >
-                        <div className="absolute top-0 right-0 bottom-0 w-10 bg-white/30 skew-x-[-20deg] animate-[shimmer_2s_infinite]"></div>
-                      </motion.div>
-                    </div>
-                  </div>
-
-                  {/* Project Badge */}
-                  <motion.div
-                    whileHover={{ x: 5 }}
-                    className="mt-6 flex items-center gap-3 bg-primary/5 p-2 rounded-lg border border-primary/10 cursor-pointer hover:bg-primary/10 transition-colors"
-                  >
-                    <div className="w-8 h-8 rounded bg-primary/20 flex items-center justify-center text-xs font-bold text-primary shadow-inner">V3</div>
-                    <div className="text-left">
-                      <p className="text-[10px] font-bold text-primary leading-tight">VITRINE 360</p>
-                      <p className="text-[9px] text-muted-foreground leading-tight">Live Operation</p>
-                    </div>
-                    <div className="ml-auto flex items-center gap-1">
-                      <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></div>
-                      <span className="text-[8px] font-bold text-emerald-500">LIVE</span>
-                    </div>
-                  </motion.div>
-                </motion.div>
+          <ScrollFadeIn>
+            <div className="max-w-4xl mx-auto rounded-3xl border border-primary/20 bg-white dark:bg-slate-950 p-8 sm:p-12 shadow-xl">
+              <span className="text-sm font-semibold text-primary uppercase tracking-wider">
+                {language === "pt" ? "Empreendedorismo" : "Entrepreneurship"}
+              </span>
+              <div className="mt-3 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+                <div className="max-w-2xl">
+                  <h2 className="text-3xl sm:text-4xl font-bold">Capybara Holding</h2>
+                  <p className="text-lg text-muted-foreground mt-4">
+                    {language === "pt"
+                      ? "Sou fundador e proprietário da Capybara Holding. É por meio dela que organizo e conduzo meus projetos e desenvolvimentos digitais."
+                      : "I am the founder and owner of Capybara Holding, the company through which I organize and lead my digital projects and development work."}
+                  </p>
+                </div>
+                <a href="https://capybaraholding.com.br" target="_blank" rel="noopener noreferrer" className="shrink-0 inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-semibold hover:shadow-lg hover:shadow-primary/25 smooth-transition">
+                  {language === "pt" ? "Conheça a Capybara Holding" : "Visit Capybara Holding"}
+                  <ArrowRight size={18} />
+                </a>
               </div>
             </div>
-
-            <div className="space-y-6">
-              <div>
-                <span className="text-sm font-semibold text-primary uppercase tracking-wider">
-                  {t('capybara.badge')}
-                </span>
-                <h2 className="text-4xl font-bold mt-2">
-                  {t('capybara.title')} <span className="gradient-text">{t('capybara.titleGradient')}</span>
-                </h2>
-              </div>
-
-              <p className="text-lg text-muted-foreground">
-                {t('capybara.description')}
-              </p>
-
-              <div className="space-y-4">
-                {[t('capybara.item1'), t('capybara.item2'), t('capybara.item3'), t('capybara.item4')].map((item) => (
-                  <div key={item} className="flex items-start gap-3">
-                    <div className="w-5 h-5 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white text-xs font-bold flex-shrink-0 mt-1">
-                      ✓
-                    </div>
-                    <p className="text-muted-foreground">{item}</p>
-                  </div>
-                ))}
-              </div>
-
-              <Link
-                to="/capybara-holding"
-                className="inline-block px-8 py-3 rounded-lg bg-gradient-to-r from-secondary to-primary text-white font-semibold smooth-transition hover:shadow-lg hover:shadow-secondary/30"
-              >
-                {t('capybara.learnMore')}
-              </Link>
-            </div>
-          </div>
+          </ScrollFadeIn>
         </div>
       </section>
 
