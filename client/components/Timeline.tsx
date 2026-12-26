@@ -13,78 +13,18 @@ interface TimelineItem {
 
 export const timelineData: Record<string, TimelineItem[]> = {
   pt: [
-    {
-      type: 'education',
-      title: 'Gestão de T.I - Graduação',
-      institution: 'Universidade Anhembi Morumbi',
-      year: '2025 - Presente',
-      description: 'Foco em gestão ágil, liderança técnica e infraestrutura cloud.',
-    },
-    {
-      type: 'work',
-      title: 'Desenvolvedor Full Stack Júnior',
-      institution: 'Freelancer',
-      year: '2024 - Presente',
-      description: 'Desenvolvimento de aplicações web completas para clientes locais.',
-    },
-    {
-      type: 'education',
-      title: 'Análise e Desenvolvimento de Sistemas - Graduação',
-      institution: 'Universidade Anhembi Morumbi',
-      year: '2024 - Presente',
-      description: 'Estudando análise de sistemas, desenvolvimento de software e boas práticas de engenharia.',
-    },
-    {
-      type: 'book',
-      title: 'Clean Code',
-      institution: 'Robert C. Martin',
-      year: '2023',
-      description: 'Estudo aprofundado sobre boas práticas de codificação e refatoração.',
-    },
-    {
-      type: 'certification',
-      title: 'AWS Certified Cloud Practitioner',
-      institution: 'Amazon Web Services',
-      year: '2023',
-      description: 'Fundamentos de computação em nuvem e serviços AWS.',
-    },
+    { type: 'education', title: 'Gestão de Tecnologia da Informação - Graduação', institution: 'Universidade Anhembi Morumbi', year: '2025 - Atual', description: 'Graduação em andamento, com foco em gestão de tecnologia, processos e estratégia de TI.' },
+    { type: 'education', title: 'Ciência de Dados e Inteligência Artificial - Pós-graduação', institution: 'Pós-graduação', year: 'Em andamento', description: 'Aprofundamento em ciência de dados, inteligência artificial e suas aplicações.' },
+    { type: 'education', title: 'Análise e Desenvolvimento de Sistemas - Graduação', institution: 'Universidade Anhembi Morumbi', year: 'Concluído', description: 'Formação concluída em análise, desenvolvimento e implementação de sistemas de software.' },
+    { type: 'work', title: 'Desenvolvedor Full Stack', institution: 'Projetos próprios e atuação independente', year: '2024 - Atual', description: 'Planejamento e desenvolvimento de aplicações, produtos digitais e soluções web de ponta a ponta.' },
+    { type: 'certification', title: 'AWS Certified Cloud Practitioner', institution: 'Amazon Web Services', year: '2023', description: 'Fundamentos de computação em nuvem e serviços AWS.' },
   ],
   en: [
-    {
-      type: 'education',
-      title: 'IT Management - Undergraduate',
-      institution: 'Anhembi Morumbi University',
-      year: '2025 - Present',
-      description: 'Focus on agile management, technical leadership and cloud infrastructure.',
-    },
-    {
-      type: 'work',
-      title: 'Junior Full Stack Developer',
-      institution: 'Freelance',
-      year: '2024 - Present',
-      description: 'Developing full-stack web applications for local and international clients.',
-    },
-    {
-      type: 'education',
-      title: 'Analysis and Development of Systems - Undergraduate',
-      institution: 'Anhembi Morumbi University',
-      year: '2024 - Present',
-      description: 'Studying systems analysis, software development and engineering best practices.',
-    },
-    {
-      type: 'book',
-      title: 'Clean Code',
-      institution: 'Robert C. Martin',
-      year: '2023',
-      description: 'Deep dive into coding best practices and refactoring techniques.',
-    },
-    {
-      type: 'certification',
-      title: 'AWS Certified Cloud Practitioner',
-      institution: 'Amazon Web Services',
-      year: '2023',
-      description: 'Fundamentals of cloud computing and AWS services.',
-    },
+    { type: 'education', title: 'Information Technology Management - Undergraduate', institution: 'Anhembi Morumbi University', year: '2025 - Present', description: 'Undergraduate studies focused on IT management, processes and technology strategy.' },
+    { type: 'education', title: 'Data Science and Artificial Intelligence - Postgraduate', institution: 'Postgraduate studies', year: 'In progress', description: 'Advanced studies in data science, artificial intelligence and their applications.' },
+    { type: 'education', title: 'Systems Analysis and Development - Undergraduate', institution: 'Anhembi Morumbi University', year: 'Completed', description: 'Completed degree in systems analysis, software development and implementation.' },
+    { type: 'work', title: 'Full Stack Developer', institution: 'Independent and personal projects', year: '2024 - Present', description: 'Planning and developing applications, digital products and end-to-end web solutions.' },
+    { type: 'certification', title: 'AWS Certified Cloud Practitioner', institution: 'Amazon Web Services', year: '2023', description: 'Fundamentals of cloud computing and AWS services.' },
   ],
 };
 
